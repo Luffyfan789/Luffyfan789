@@ -1,0 +1,17 @@
+# Projects
+
+| Project | What it does | Try it |
+| :--- | :--- | :--- |
+| [Penny Ledger](https://github.com/Luffyfan789/python-payment-ledger) | Simulated GBP double-entry payment ledger with FastAPI, SQLAlchemy, transactional safeguards and an interactive dashboard. | [Live demo](https://luffyfan789.github.io/python-payment-ledger/) |
+| [Audix](https://github.com/Luffyfan789/Audix) | Free single-page website audits with 22 transparent performance, accessibility, SEO and security-header checks. | [Audit a website](https://audix-check.vercel.app/) |
+| [Worktree Radar](https://github.com/Luffyfan789/worktree-radar) | Read-only local dashboard mapping Git worktrees to branches, changes, upstream status and development ports. | [Run the demo](https://github.com/Luffyfan789/worktree-radar#run-it-locally) |
+| [Glyphbloom](https://github.com/Luffyfan789/Glyphbloom) | Interactive 3D experiment that transforms names into personalized flowers. | [Create a bloom](https://luffyfan789.github.io/Glyphbloom/) |
+| [CodexPeek Community](https://github.com/Luffyfan789/CodexPeek) | A community edition of the MIT-licensed upstream macOS usage monitor, with local history and billing notes. | [Mac download](https://github.com/Luffyfan789/CodexPeek/releases/tag/v1.0.0) |
+
+## Current focus
+
+Python · backend development · APIs · SQL · testing · Git & CI/CD
+
+I develop through practical projects, collaboration and AI-assisted tooling, with reproducible examples and tests documented in the repositories.
+
+[Back to profile](https://github.com/Luffyfan789)
