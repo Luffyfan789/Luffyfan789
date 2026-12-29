@@ -2,7 +2,7 @@
 
 | Project | What it does | Try it |
 | :--- | :--- | :--- |
-| [Candlune](https://candlune.com/) | Production trading-practice platform with historical market replay, trade journaling and analytics. Real users, including 3 paying customers as of December 2026. | [Live platform](https://candlune.com/) |
+| [Candlune](https://candlune.com/) | Production trading-practice platform with historical market replay, trade journaling and analytics. 300+ registered users and 3 paying customers, with ongoing platform usage as of December 2026. | [Live platform](https://candlune.com/) |
 | [Penny Ledger](https://github.com/Luffyfan789/python-payment-ledger) | Simulated GBP double-entry payment ledger with FastAPI, SQLAlchemy, transactional safeguards and an interactive dashboard. | [Live demo](https://luffyfan789.github.io/python-payment-ledger/) |
 | [Audix](https://github.com/Luffyfan789/Audix) | Free single-page website audits with 22 transparent performance, accessibility, SEO and security-header checks. | [Audit a website](https://audix-check.vercel.app/) |
 | [Worktree Radar](https://github.com/Luffyfan789/worktree-radar) | Read-only local dashboard mapping Git worktrees to branches, changes, upstream status and development ports. | [Run the demo](https://github.com/Luffyfan789/worktree-radar#run-it-locally) |
