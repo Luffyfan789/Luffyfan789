@@ -9,6 +9,8 @@
 | [Glyphbloom](https://github.com/Luffyfan789/Glyphbloom) | Interactive 3D experiment that transforms names into personalized flowers. | [Create a bloom](https://luffyfan789.github.io/Glyphbloom/) |
 | [CodexPeek Community](https://github.com/Luffyfan789/CodexPeek) | A community edition of the MIT-licensed upstream macOS usage monitor, with local history and billing notes. | [Mac download](https://github.com/Luffyfan789/CodexPeek/releases/tag/v1.0.0) |
 
+| [CI Lens](https://github.com/Luffyfan789/ci-lens) | Offline Node.js CLI that finds failing CI steps, source locations and commands, with text, JSON and standalone HTML reports. | [Release and demo](https://github.com/Luffyfan789/ci-lens/releases/tag/v1.0.0) |
+
 ## Current focus
 
 Python · backend development · APIs · SQL · testing · Git & CI/CD
