@@ -3,7 +3,7 @@
 | Pull request | Change | Status |
 | :--- | :--- | :--- |
 | [PyCQA/flake8-bugbear #843](https://github.com/PyCQA/flake8-bugbear/pull/843) | Detect shared mutable `bytearray` values in `dict.fromkeys`; add regression coverage. | **Merged** — 29 Dec 2026 |
-| [Aadi071/screenshot-origin #32](https://github.com/Aadi071/screenshot-origin/pull/32) | Reject invalid keyboard modifiers and empty keys in CLI preparation. | Submitted |
+| [Aadi071/screenshot-origin #32](https://github.com/Aadi071/screenshot-origin/pull/32) | Reject invalid keyboard modifiers and empty keys in CLI preparation. | **Merged** — 29 Dec 2026 |
 | [anjalisrgi/toolschema-doctor #4](https://github.com/anjalisrgi/toolschema-doctor/pull/4) | Add SARIF 2.1.0 output for schema-diff findings. | Submitted |
 | [mattpilleul/filekept #5](https://github.com/mattpilleul/filekept/pull/5) | Support UTF-8 HTML input from stdin with `filekept add -`. | Submitted |
 | [python/typeshed #17547](https://github.com/python/typeshed/pull/17547) | Improve Pyright regression diagnostic reporting. | Submitted |
