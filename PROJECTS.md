@@ -11,6 +11,8 @@
 
 | [CI Lens](https://github.com/Luffyfan789/ci-lens) | Offline Node.js CLI that finds failing CI steps, source locations and commands, with text, JSON and standalone HTML reports. | [Release and demo](https://github.com/Luffyfan789/ci-lens/releases/tag/v1.0.0) |
 
+| [ContextKit](https://github.com/Luffyfan789/contextkit-worktree) | Python CLI builds a size-limited, reviewable Markdown handoff from a Git task, local source and tests. | [CLI and demo](https://github.com/Luffyfan789/contextkit-worktree) |
+
 ## Current focus
 
 Python · backend development · APIs · SQL · testing · Git & CI/CD
