@@ -2,6 +2,8 @@
 
 | Pull request | Change | Status |
 | :--- | :--- | :--- |
+| [uniqueopensource/Keel #99](https://github.com/uniqueopensource/Keel/pull/99) | Keep custom commands and refresh stale observations with `keel update --keep-local`. | Submitted |
+| [crisptech/pixport #41](https://github.com/crisptech/pixport/pull/41) | Reject `--background` for non-JPEG output before reading the source image. | Submitted |
 | [PyCQA/flake8-bugbear #843](https://github.com/PyCQA/flake8-bugbear/pull/843) | Detect shared mutable `bytearray` values in `dict.fromkeys`; add regression coverage. | **Merged** — 29 Dec 2026 |
 | [Aadi071/screenshot-origin #32](https://github.com/Aadi071/screenshot-origin/pull/32) | Reject invalid keyboard modifiers and empty keys in CLI preparation. | **Merged** — 29 Dec 2026 |
 | [anjalisrgi/toolschema-doctor #4](https://github.com/anjalisrgi/toolschema-doctor/pull/4) | Add SARIF 2.1.0 output for schema-diff findings. | **Merged** — 30 Dec 2026 |
