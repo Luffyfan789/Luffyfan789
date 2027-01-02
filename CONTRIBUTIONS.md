@@ -2,6 +2,8 @@
 
 | Pull request | Change | Status |
 | :--- | :--- | :--- |
+| [crisptech/pixport #44](https://github.com/crisptech/pixport/pull/44) | Preserve XMP captions and rights in PNG, TIFF and supported JPEG exports. | Submitted |
+| [Marcello00921/cc-run-detached #9](https://github.com/Marcello00921/cc-run-detached/pull/9) | Report a failed start from `--launch` while preserving success for commands that start and exit immediately. | Submitted |
 | [uniqueopensource/Keel #99](https://github.com/uniqueopensource/Keel/pull/99) | Keep custom commands and refresh stale observations with `keel update --keep-local`. | **Merged** — 2 Jan 2027 |
 | [crisptech/pixport #41](https://github.com/crisptech/pixport/pull/41) | Reject `--background` for non-JPEG output before reading the source image. | **Merged** — 1 Jan 2027 |
 | [PyCQA/flake8-bugbear #843](https://github.com/PyCQA/flake8-bugbear/pull/843) | Detect shared mutable `bytearray` values in `dict.fromkeys`; add regression coverage. | **Merged** — 29 Dec 2026 |
